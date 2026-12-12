@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">شبكة بلا إنترنت</string>
+    <string name="notif_channel">خدمة الشبكة</string>
+    <string name="notif_title">الشبكة المحلية تعمل</string>
+    <string name="notif_text">الاستماع للأجهزة القريبة</string>
+
+    <string name="home_title">الأجهزة القريبة</string>
+    <string name="connected">متصل</string>
+    <string name="bridge">جسر</string>
+    <string name="bridge_on">وضع الجسر مفعّل – يتم ترحيل الحزم</string>
+    <string name="bridge_off">وضع الجسر متوقف</string>
+    <string name="discovered">تم اكتشافه</string>
+    <string name="connect">اتصال</string>
+    <string name="saved_contacts">جهات الاتصال المحفوظة</string>
+    <string name="offline">غير متصل</string>
+    <string name="no_peers">لا توجد أجهزة بعد. افتح التطبيق على هاتف قريب.</string>
+    <string name="scan">بحث</string>
+    <string name="my_id">هويتي</string>
+    <string name="device_name">اسم الجهاز</string>
+    <string name="save">حفظ</string>
+    <string name="device_id">معرّف الجهاز</string>
+    <string name="fingerprint">بصمة المفتاح</string>
+    <string name="share">مشاركة</string>
+    <string name="forget">حذف الجهة</string>
+    <string name="back">رجوع</string>
+
+    <string name="type_message">اكتب رسالة…</string>
+    <string name="normal_mode">عادية</string>
+    <string name="ephemeral_mode">مؤقتة</string>
+    <string name="after_send">بعد الإرسال</string>
+    <string name="after_read">بعد القراءة</string>
+    <string name="t_10s">١٠ ثوانٍ</string>
+    <string name="t_1m">دقيقة</string>
+    <string name="t_1h">ساعة</string>
+    <string name="attach">إرفاق</string>
+    <string name="send">إرسال</string>
+    <string name="file_too_big">حجم الملف يتجاوز الحد الأقصى 100 ميجابايت.</string>
+    <string name="pending">بانتظار مسار الوصول…</string>
+    <string name="sent">أُرسلت</string>
+    <string name="failed">فشلت</string>
+    <string name="open">فتح</string>
+    <string name="ble_file_note">الملفات تحتاج Wi-Fi أو نقطة اتصال؛ البلوتوث للنصوص فقط.</string>
+    <string name="perm_needed">امنح أذونات الأجهزة القريبة لاكتشاف الهواتف.</string>
+    <string name="grant">منح</string>
+    <string name="key_changed">تغيّر مفتاح الجهاز المقابل — رُفض الاتصال. احذف الجهة لإعادة الاقتران.</string>
+    <string name="need_direct">اتصل بالجهاز مباشرة أولاً.</string>
+    <string name="no_key">مفتاح الجهاز غير معروف بعد — انتظر ظهوره.</string>
+</resources>

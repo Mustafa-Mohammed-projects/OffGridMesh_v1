@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OffGrid Mesh</string>
+    <string name="notif_channel">Mesh service</string>
+    <string name="notif_title">Mesh is running</string>
+    <string name="notif_text">Listening for nearby devices</string>
+
+    <string name="home_title">Nearby devices</string>
+    <string name="connected">Connected</string>
+    <string name="bridge">Bridge</string>
+    <string name="bridge_on">Bridge mode ON – relaying packets</string>
+    <string name="bridge_off">Bridge mode OFF</string>
+    <string name="discovered">Discovered</string>
+    <string name="connect">Connect</string>
+    <string name="saved_contacts">Saved contacts</string>
+    <string name="offline">Offline</string>
+    <string name="no_peers">No devices yet. Open the app on another phone nearby.</string>
+    <string name="scan">Scan</string>
+    <string name="my_id">My identity</string>
+    <string name="device_name">Device name</string>
+    <string name="save">Save</string>
+    <string name="device_id">Device ID</string>
+    <string name="fingerprint">Key fingerprint</string>
+    <string name="share">Share</string>
+    <string name="forget">Forget</string>
+    <string name="back">Back</string>
+
+    <string name="type_message">Type a message…</string>
+    <string name="normal_mode">Normal</string>
+    <string name="ephemeral_mode">Disappearing</string>
+    <string name="after_send">After send</string>
+    <string name="after_read">After read</string>
+    <string name="t_10s">10 s</string>
+    <string name="t_1m">1 min</string>
+    <string name="t_1h">1 h</string>
+    <string name="attach">Attach</string>
+    <string name="send">Send</string>
+    <string name="file_too_big">File exceeds the 100 MB limit.</string>
+    <string name="pending">Waiting for route…</string>
+    <string name="sent">Sent</string>
+    <string name="failed">Failed</string>
+    <string name="open">Open</string>
+    <string name="ble_file_note">Files need Wi-Fi / hotspot; Bluetooth carries text only.</string>
+    <string name="perm_needed">Grant the nearby-devices permissions to discover phones.</string>
+    <string name="grant">Grant</string>
+    <string name="key_changed">Peer key changed — connection refused. Forget the contact to re-pair.</string>
+    <string name="need_direct">Open the app on a nearby phone and connect first.</string>
+    <string name="no_key">Peer key unknown yet — wait for it to appear.</string>
+</resources>
