@@ -219,7 +219,7 @@ class NetworkDiscoveryEngine(
                                     d.deviceName.ifBlank { d.deviceAddress }, null, address = d.deviceAddress))
                             }
                         }
-                        WifiP2pManager.WIFI_P2P_CONNECTION_STATE_CHANGE_ACTION -> mgr.requestConnectionInfo(ch) { info ->
+                        WifiP2pManager.WIFI_P2P_CONNECTION_CHANGED_ACTION -> mgr.requestConnectionInfo(ch) { info ->
                             if (info.groupFormed && !info.isGroupOwner)
                                 info.groupOwnerAddress?.hostAddress?.let { listener.onGroupOwnerReady(it) }
                         }
@@ -230,7 +230,7 @@ class NetworkDiscoveryEngine(
         p2pReceiver = receiver
         val f = IntentFilter().apply {
             addAction(WifiP2pManager.WIFI_P2P_PEERS_CHANGED_ACTION)
-            addAction(WifiP2pManager.WIFI_P2P_CONNECTION_STATE_CHANGE_ACTION)
+            addAction(WifiP2pManager.WIFI_P2P_CONNECTION_CHANGED_ACTION)
         }
         ContextCompat.registerReceiver(context, receiver, f, ContextCompat.RECEIVER_NOT_EXPORTED)
         mgr.discoverPeers(ch, null)
